@@ -1,0 +1,19 @@
+# game-session-rotation-java-session-refresh-gaming-java-a
+
+> A layered Java example for refresh-token rotation and moderation-driven session revocation.
+
+## What this repository proves
+
+User outcome: Shows a concrete rotation and revocation decision around a live-game moderation queue.
+Use case: game session security
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: java
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `auth.session.refresh`
+
+Infrai capabilities used: auth.session.create, auth.session.refresh, auth.session.revoke
+Runnable entry points: see README.md
+Verification sources: `src/test/java/example/game/GameSessionServiceTest.java`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
